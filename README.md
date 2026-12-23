@@ -1,7 +1,8 @@
 # Cakrawala Steady Momentum
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--stocks--week--01-blue)](https://make.fun/bounty/predicted-stocks-week-01)
-[![predicted.gg](https://img.shields.io/badge/predicted.gg-live%20paper%20equities-green)](https://predicted.gg)
+[![make.fun](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/Huntter12/predicted-stocks-week-01/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/Huntter12/predicted-stocks-week-01/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01)
 
 A conservative live US equities bot racing on
 [predicted.gg](https://predicted.gg) for the make.fun campaign
